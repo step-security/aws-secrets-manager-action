@@ -30,7 +30,7 @@
   "homepage": "https://github.com/step-security/aws-secrets-manager-action#readme",
   "dependencies": {
     "@actions/core": "^1.2.6",
-    "aws-sdk": "^2.792.0",
+    "aws-sdk": "^2.1693.0",
     "axios": "^1.22.0"
   },
   "devDependencies": {
