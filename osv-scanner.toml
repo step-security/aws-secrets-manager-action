@@ -1,0 +1,11 @@
+[[IgnoredVulns]]
+id = "GHSA-j965-2qgj-vjmq"
+reason = "Vulnerability requires a caller-supplied region parameter. This action passes an empty config and never exposes region as an input, so the vulnerable code path is not reachable."
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+reason = "glob is a transitive dev dependency of jest and eslint. It is not included in the action runtime (dist/index.js is built with ncc from src/ only) and poses no risk in production."
+
+[[IgnoredVulns]]
+id = "GHSA-w5hq-g745-h8pq"
+reason = "uuid is a transitive dependency of aws-sdk used internally for request correlation IDs only. It is not used for any security-sensitive purpose and is not controllable by external input."
